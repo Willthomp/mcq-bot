@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/mcq.py": {
+      "runtime": "python3.11"
+    }
+  },
+  "cron": [
+    {
+      "path": "/api/mcq",
+      "schedule": "* * * * *"
+    }
+  ]
+}
